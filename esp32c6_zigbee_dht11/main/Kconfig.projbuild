@@ -1,0 +1,37 @@
+menu "DHT11 Sensor Configuration"
+
+config EXAMPLE_DHT11_GPIO
+    int "GPIO used for the DHT11 data signal"
+    range 0 48
+    default 2
+    help
+        Select the GPIO that is connected to the single-wire DHT11 data pin.
+        A 5k-10k pull-up resistor to 3.3 V is required. The pin must support
+        open-drain mode and not be shared with other peripherals.
+
+config EXAMPLE_SENSOR_UPDATE_INTERVAL_S
+    int "Seconds between DHT11 samples"
+    range 2 600
+    default 10
+    help
+        Controls how often the firmware queries the DHT11 sensor and refreshes
+        the Zigbee attributes. Shorter intervals increase traffic and power
+        usage, longer intervals increase latency.
+
+config EXAMPLE_TEMP_REPORTABLE_CHANGE
+    int "Temperature reportable change (0.01 degC)"
+    range 5 500
+    default 50
+    help
+        Minimum temperature change that triggers an attribute report. The value
+        is expressed in hundredths of a degree Celsius.
+
+config EXAMPLE_HUMIDITY_REPORTABLE_CHANGE
+    int "Humidity reportable change (0.01 %RH)"
+    range 10 1000
+    default 200
+    help
+        Minimum humidity change that triggers an attribute report. The value is
+        expressed in hundredths of percent relative humidity.
+
+endmenu

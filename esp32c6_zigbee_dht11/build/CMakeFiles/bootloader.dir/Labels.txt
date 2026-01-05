@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/CMakeFiles/bootloader
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/CMakeFiles/bootloader.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/CMakeFiles/bootloader-complete.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

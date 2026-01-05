@@ -1,0 +1,3 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/adam/.espressif/tools/python/v5.5.2/venv/bin/python3 -DESP_PLATFORM=1 -DIDF_TARGET=esp32c6 -DCCACHE_ENABLE=0 /Users/adam/Documents/GitHub/zigbee-temp-monitor/esp32c6_zigbee_dht11
+fatal: not a git repository (or any of the parent directories): .git
+30aaf645--1.6.4-2026-01-05 22:22:13 UTC
